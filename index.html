@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Umar Medical Laboratory | Lab Management System</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">New Umar Medical Laboratory</div>
+    <nav class="nav-links">
+      <a href="#platform">Platform</a>
+      <a href="#catalog">Test Catalog</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#book">Book</a>
+    </nav>
+    <div class="actions">
+      <button class="ghost">Request Demo</button>
+      <button class="primary">Sign In</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">ISO 15189 Ready · HL7/FHIR Connectivity</p>
+      <h1>Modern Lab Management System for Diagnostics, Research, and Outreach</h1>
+      <p class="lede">New Umar Medical Laboratory unifies patient intake, sample tracking, QC, billing, and analytics into one secure web platform with real-time dashboards and automated reporting.</p>
+      <div class="hero-actions">
+        <button class="primary">Launch Web Portal</button>
+        <button class="ghost">Download Mobile App</button>
+        <button class="outline">View Security Whitepaper</button>
+      </div>
+      <div class="badges">
+        <span>24/7 Support</span>
+        <span>Multi-site Ready</span>
+        <span>End-to-end Traceability</span>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="panel-header">Live Operations</div>
+      <div class="panel-body">
+        <div class="stat-grid">
+          <div class="stat">
+            <p>Active Orders</p>
+            <h3>428</h3>
+            <small>+36 vs yesterday</small>
+          </div>
+          <div class="stat">
+            <p>TAT &lt; 4h</p>
+            <h3>92%</h3>
+            <small>Median 2h 14m</small>
+          </div>
+          <div class="stat">
+            <p>QC Pass Rate</p>
+            <h3>99.2%</h3>
+            <small>Across 34 analyzers</small>
+          </div>
+          <div class="stat">
+            <p>On-time Pickup</p>
+            <h3>97%</h3>
+            <small>14 courier routes</small>
+          </div>
+        </div>
+        <div class="timeline" id="activity-feed">
+          <div class="timeline-item">
+            <span class="tag success">Released</span>
+            <div>
+              <p>Biochemistry report shared with Dr. Idris</p>
+              <small>2 min ago · auto-notified patient</small>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="tag info">Collected</span>
+            <div>
+              <p>Sample #A10388 barcoded at Zaria Clinic</p>
+              <small>8 min ago · chain-of-custody secured</small>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="tag warning">Pending</span>
+            <div>
+              <p>Insurance pre-auth required for MRI w/ contrast</p>
+              <small>12 min ago · billing team notified</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="platform" class="section two-col">
+    <div>
+      <p class="eyebrow">Platform Modules</p>
+      <h2>Everything your laboratory needs in one dashboard</h2>
+      <p class="body">From patient self-scheduling to reference lab integrations, New Umar Medical Laboratory digitizes every touchpoint. Configurable workflows, granular roles, and enterprise-grade audit trails keep teams aligned and compliant.</p>
+      <ul class="feature-list">
+        <li>Patient & Provider Portals with secure messaging and e-signatures</li>
+        <li>Specimen collection routing, geofenced pickups, and barcode-driven chain of custody</li>
+        <li>Analyzer connectivity (HL7/ASTM), middleware rules, delta checks, and reflex testing</li>
+        <li>Inventory with expirations, cold-chain monitoring, and PAR-level alerts</li>
+        <li>Billing automation: payer rules, price books, copay capture, and claim scrubbing</li>
+        <li>Quality management: IQC, EQA, instrument maintenance, CAPA tracking</li>
+        <li>Real-time dashboards for TAT, utilization, rejection reasons, and courier SLAs</li>
+        <li>Results delivery: branded PDF reports, watermarking, SMS/email/WhatsApp notifications</li>
+      </ul>
+      <div class="pill-row">
+        <span class="pill">HL7/FHIR</span>
+        <span class="pill">ISO 15189</span>
+        <span class="pill">HIPAA/GDPR</span>
+        <span class="pill">CAP/CLIA Ready</span>
+      </div>
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Digital Front Desk</h3>
+        <p>Online registration, ID capture, consent forms, and automated triage to the right collection center.</p>
+      </div>
+      <div class="card">
+        <h3>Sample Lifecycle</h3>
+        <p>Chain-of-custody logs, environmental checks, aliquot mapping, and courier proof-of-delivery.</p>
+      </div>
+      <div class="card">
+        <h3>Reporting Studio</h3>
+        <p>Configurable templates, interpretive comments, multilingual output, and physician e-signature.</p>
+      </div>
+      <div class="card">
+        <h3>Security & Audit</h3>
+        <p>SOC 2 aligned controls with full audit trails on every login, data export, and result amendment.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" class="section">
+    <div class="section-header">
+      <div>
+        <p class="eyebrow">Test Catalog</p>
+        <h2>Searchable catalog with prices, requirements, and TAT</h2>
+        <p class="body">Clinicians can quickly find assays, view collection instructions, and send orders directly to the closest collection center.</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" id="catalog-search" placeholder="Search by name, code, or specialty" />
+        <div class="filters">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="chemistry">Chemistry</button>
+          <button class="chip" data-filter="hematology">Hematology</button>
+          <button class="chip" data-filter="microbiology">Microbiology</button>
+          <button class="chip" data-filter="imaging">Imaging</button>
+        </div>
+      </div>
+    </div>
+    <div class="catalog-grid" id="catalog-grid">
+      <article class="catalog-card" data-category="chemistry" data-title="Comprehensive Metabolic Panel (CMP)">
+        <header>
+          <div>
+            <p class="code">Code: CMP-14</p>
+            <h3>Comprehensive Metabolic Panel</h3>
+          </div>
+          <span class="tag success">TAT: 4h</span>
+        </header>
+        <p>14-analyte profile including glucose, electrolytes, renal and hepatic markers. Fasting preferred.</p>
+        <div class="meta">Specimen: Serum · Price: ₦18,500</div>
+      </article>
+      <article class="catalog-card" data-category="hematology" data-title="Complete Blood Count (CBC)">
+        <header>
+          <div>
+            <p class="code">Code: CBC-01</p>
+            <h3>Complete Blood Count</h3>
+          </div>
+          <span class="tag info">TAT: 1h</span>
+        </header>
+        <p>Automated hematology with 5-part differential, morphology flags, and critical value alerts.</p>
+        <div class="meta">Specimen: EDTA Whole Blood · Price: ₦7,200</div>
+      </article>
+      <article class="catalog-card" data-category="microbiology" data-title="Blood Culture & Sensitivity">
+        <header>
+          <div>
+            <p class="code">Code: MIC-22</p>
+            <h3>Blood Culture &amp; Sensitivity</h3>
+          </div>
+          <span class="tag warning">TAT: 72h</span>
+        </header>
+        <p>Aerobic/anaerobic bottles with rapid alerts, colony counts, and antibiotic stewardship comments.</p>
+        <div class="meta">Specimen: Whole Blood · Price: ₦28,000</div>
+      </article>
+      <article class="catalog-card" data-category="imaging" data-title="MRI Brain with Contrast">
+        <header>
+          <div>
+            <p class="code">Code: IMG-15</p>
+            <h3>MRI Brain with Contrast</h3>
+          </div>
+          <span class="tag info">TAT: 24h</span>
+        </header>
+        <p>Neuro-imaging with radiologist overread, structured findings, and DICOM viewer access for physicians.</p>
+        <div class="meta">Specimen: Radiology · Price: ₦115,000</div>
+      </article>
+      <article class="catalog-card" data-category="chemistry" data-title="HbA1c">
+        <header>
+          <div>
+            <p class="code">Code: HBA1C-02</p>
+            <h3>HbA1c (Glycated Hemoglobin)</h3>
+          </div>
+          <span class="tag success">TAT: 3h</span>
+        </header>
+        <p>NGSP-certified HPLC assay with average glucose calculation and trend visualization.</p>
+        <div class="meta">Specimen: EDTA Blood · Price: ₦9,800</div>
+      </article>
+      <article class="catalog-card" data-category="hematology" data-title="Coagulation Profile">
+        <header>
+          <div>
+            <p class="code">Code: COAG-03</p>
+            <h3>Coagulation Profile</h3>
+          </div>
+          <span class="tag warning">TAT: 5h</span>
+        </header>
+        <p>PT/INR, aPTT, fibrinogen, and D-dimer with reflex mixing studies and pathologist review.</p>
+        <div class="meta">Specimen: Citrated Plasma · Price: ₦21,500</div>
+      </article>
+    </div>
+  </section>
+
+  <section id="workflow" class="section two-col reverse">
+    <div>
+      <p class="eyebrow">End-to-End Workflow</p>
+      <h2>Transparent sample journey from registration to results</h2>
+      <p class="body">Track every hop—accessioning, analyzer runs, verification, billing, and logistics— with alerts for delays or QC events.</p>
+      <ol class="steps">
+        <li><strong>Pre-Analytics:</strong> Online booking, insurance checks, label printing, and courier dispatch.</li>
+        <li><strong>Analytics:</strong> Instrument interfacing, delta checks, reflex rules, and peer review sign-off.</li>
+        <li><strong>Post-Analytics:</strong> Branded results, critical value escalation, and patient-friendly explanations.</li>
+      </ol>
+      <div class="accordions" id="faq">
+        <div class="accordion">
+          <button class="accordion-toggle">How do providers send orders?</button>
+          <div class="accordion-body">Via the provider portal, API, or integrated EMR (HL7/FHIR). Orders auto-match to price books, authorizations, and courier routes.</div>
+        </div>
+        <div class="accordion">
+          <button class="accordion-toggle">What about quality controls?</button>
+          <div class="accordion-body">Schedule IQC, track Levey-Jennings charts, document calibrations, and launch CAPA workflows when rules are violated.</div>
+        </div>
+        <div class="accordion">
+          <button class="accordion-toggle">Is billing automated?</button>
+          <div class="accordion-body">Yes—capture copays, validate coverage, post charges to insurers, and generate reconciled statements for corporate accounts.</div>
+        </div>
+      </div>
+    </div>
+    <div class="board">
+      <div class="board-row">
+        <div class="board-card">
+          <p class="label">Sample Chain of Custody</p>
+          <h3>Green Route · CLN-09</h3>
+          <ul>
+            <li>Picked up: 08:20 · Courier Musa</li>
+            <li>Received at Main Lab: 08:47</li>
+            <li>Analyzed on Cobas 6000: 09:32</li>
+            <li>Review in LIS: Pending Pathologist</li>
+          </ul>
+        </div>
+        <div class="board-card">
+          <p class="label">Logistics</p>
+          <h3>14 Active Routes</h3>
+          <p>Cold-chain validated · SLA alerts · Driver app with photo proof.</p>
+        </div>
+      </div>
+      <div class="board-row">
+        <div class="board-card highlight">
+          <p class="label">QC Event</p>
+          <h3>Reagent Expiry Warning</h3>
+          <p>Hematology analyzer flagged lot #BB28 expiring in 3 days. Auto-generated purchase order drafted.</p>
+        </div>
+        <div class="board-card">
+          <p class="label">Audits</p>
+          <h3>Security & Compliance</h3>
+          <p>Full audit trail on data exports, amendments, and login attempts with IP, device, and MFA status.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section metrics">
+    <div class="section-header">
+      <div>
+        <p class="eyebrow">Impact</p>
+        <h2>Operational excellence across clinical, imaging, and outreach labs</h2>
+      </div>
+      <div class="pill-row">
+        <span class="pill">Phlebotomy</span>
+        <span class="pill">Microbiology</span>
+        <span class="pill">Radiology</span>
+        <span class="pill">Corporate Wellness</span>
+      </div>
+    </div>
+    <div class="metric-grid">
+      <div class="metric">
+        <h3>42%</h3>
+        <p>Faster average turnaround time after automated dispatching and reflex rules.</p>
+      </div>
+      <div class="metric">
+        <h3>99.5%</h3>
+        <p>Uptime with active-active data centers, nightly backups, and MFA enforcement.</p>
+      </div>
+      <div class="metric">
+        <h3>18%</h3>
+        <p>Revenue uplift via claim scrubbing, price book governance, and digital payments.</p>
+      </div>
+      <div class="metric">
+        <h3>12,800</h3>
+        <p>Monthly digital orders flowing through patient, provider, and API channels.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section pricing">
+    <div class="section-header">
+      <div>
+        <p class="eyebrow">Plans</p>
+        <h2>Flexible deployment models for every lab</h2>
+        <p class="body">Choose SaaS with automatic updates or private-cloud installations with dedicated VPN peering.</p>
+      </div>
+      <div class="toggle" aria-label="Toggle billing" role="group">
+        <span class="toggle-option active">Monthly</span>
+        <span class="toggle-handle"></span>
+        <span class="toggle-option">Annual</span>
+      </div>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <p class="label">Starter</p>
+        <h3>₦150k</h3>
+        <p class="sub">per site / month</p>
+        <ul>
+          <li>Patient & provider portals</li>
+          <li>Sample tracking & barcodes</li>
+          <li>Digital reporting</li>
+          <li>Email/SMS notifications</li>
+        </ul>
+        <button class="ghost">Start Trial</button>
+      </div>
+      <div class="price-card featured">
+        <p class="label">Growth</p>
+        <h3>₦420k</h3>
+        <p class="sub">per site / month</p>
+        <ul>
+          <li>Analyzer integrations</li>
+          <li>Insurance & billing rules</li>
+          <li>Inventory with alerts</li>
+          <li>Advanced dashboards</li>
+        </ul>
+        <button class="primary">Talk to Sales</button>
+      </div>
+      <div class="price-card">
+        <p class="label">Enterprise</p>
+        <h3>Custom</h3>
+        <p class="sub">multi-site / private cloud</p>
+        <ul>
+          <li>Dedicated success engineer</li>
+          <li>SOC2/GDPR controls</li>
+          <li>Bespoke integrations</li>
+          <li>24/7 premium support</li>
+        </ul>
+        <button class="ghost">Request Proposal</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="section booking">
+    <div class="form-card">
+      <p class="eyebrow">Book an Appointment</p>
+      <h2>Real-time scheduling with insurance checks</h2>
+      <form id="booking-form">
+        <label>Full Name<input type="text" name="name" required /></label>
+        <label>Email or Phone<input type="text" name="contact" required /></label>
+        <label>Preferred Location
+          <select name="location">
+            <option>Zaria Main Lab</option>
+            <option>Kaduna Diagnostic Center</option>
+            <option>Abuja Imaging Suite</option>
+          </select>
+        </label>
+        <label>Service Needed
+          <select name="service">
+            <option>Comprehensive Metabolic Panel</option>
+            <option>Complete Blood Count</option>
+            <option>Blood Culture</option>
+            <option>MRI Brain w/ Contrast</option>
+            <option>Corporate Wellness Panel</option>
+          </select>
+        </label>
+        <label>Preferred Date<input type="date" name="date" required /></label>
+        <div class="form-actions">
+          <label class="checkbox"><input type="checkbox" name="insurance" /> Insurance coverage check</label>
+          <button class="primary" type="submit">Schedule</button>
+        </div>
+        <p class="helper">We auto-verify benefits, send prep instructions, and dispatch the nearest phlebotomy team.</p>
+      </form>
+    </div>
+    <div class="updates">
+      <div class="update-card">
+        <p class="label">Recent Alerts</p>
+        <ul id="alerts">
+          <li><strong>Courier ETA:</strong> 14 minutes for route CLN-09</li>
+          <li><strong>Analyzer:</strong> Cobas 6000 calibration due in 2 hours</li>
+          <li><strong>Inventory:</strong> Vacutainer (EDTA) stock at 25%</li>
+        </ul>
+      </div>
+      <div class="update-card">
+        <p class="label">Report Sharing</p>
+        <p>Generate watermark PDFs, live tracking links, and WhatsApp notifications with a single click.</p>
+        <button class="outline">Download Sample Report</button>
+      </div>
+      <div class="update-card kpi">
+        <p class="label">KPIs</p>
+        <div class="kpi-grid">
+          <div>
+            <p>TAT &lt; 4h</p>
+            <h4>92%</h4>
+          </div>
+          <div>
+            <p>QC Pass</p>
+            <h4>99.2%</h4>
+          </div>
+          <div>
+            <p>Billing Clean Rate</p>
+            <h4>97%</h4>
+          </div>
+          <div>
+            <p>Patient NPS</p>
+            <h4>71</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section download">
+    <div>
+      <p class="eyebrow">Resources</p>
+      <h2>Stay compliant and keep teams aligned</h2>
+      <p class="body">Download SOP templates, QC logs, and training kits to accelerate onboarding.</p>
+      <div class="resource-grid">
+        <div class="resource">
+          <h4>SOP Pack</h4>
+          <p>Sample collection SOPs, labeling guides, and rejection criteria.</p>
+          <button class="ghost">Download</button>
+        </div>
+        <div class="resource">
+          <h4>Quality Toolkit</h4>
+          <p>IQC schedules, Levey-Jennings examples, and CAPA workflows.</p>
+          <button class="ghost">Download</button>
+        </div>
+        <div class="resource">
+          <h4>Billing Guide</h4>
+          <p>Payer rules, prior auth checklist, and printable price books.</p>
+          <button class="ghost">Download</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section testimonials">
+    <div class="section-header">
+      <div>
+        <p class="eyebrow">Trusted Partners</p>
+        <h2>Built with clinicians, laboratorians, and patients</h2>
+      </div>
+      <div class="pill-row">
+        <span class="pill">Provider Portal</span>
+        <span class="pill">Patient App</span>
+        <span class="pill">API First</span>
+      </div>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <p class="quote">“Turnaround times are down by almost half, and clients love the instant WhatsApp results.”</p>
+        <p class="name">— Dr. Aisha, Pathologist</p>
+      </div>
+      <div class="testimonial">
+        <p class="quote">“Inventory alerts prevented stockouts during outreach campaigns. Couriers know exactly where to go.”</p>
+        <p class="name">— Musa, Operations Lead</p>
+      </div>
+      <div class="testimonial">
+        <p class="quote">“I booked from my phone, and a phlebotomist arrived with proper PPE and digital consent.”</p>
+        <p class="name">— Patient, Kaduna</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <h3>New Umar Medical Laboratory</h3>
+      <p>Accurate diagnostics, transparent operations, and delightful patient experiences.</p>
+    </div>
+    <div class="footer-links">
+      <div>
+        <p class="label">Modules</p>
+        <a href="#platform">LIS</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#workflow">Quality</a>
+        <a href="#pricing">Billing</a>
+      </div>
+      <div>
+        <p class="label">Company</p>
+        <a href="#">About</a>
+        <a href="#">Security</a>
+        <a href="#">Status</a>
+      </div>
+      <div>
+        <p class="label">Support</p>
+        <a href="#book">Book Test</a>
+        <a href="#">Documentation</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="footer-meta">© 2024 New Umar Medical Laboratory · All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
